@@ -1,0 +1,47 @@
+/* ZERA AS CONFIGS DO NAVEGADOR */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.pagina-1 {
+    background-image: url("/static/background/bg-index.avif");
+    background-size: cover;       /* Faz a imagem cobrir o ecrã todo */
+    background-position: center;  /* Centraliza a imagem */
+    background-repeat: no-repeat; /* Evita que a imagem se repita */
+    min-height: 100vh;            /* Garante que o fundo ocupe a altura toda da janela */
+}
+
+.pagina-2{
+    background-image: url("/static/background/bg-serviço.jpg");
+    background-size: cover;       /* Faz a imagem cobrir o ecrã todo */
+    background-position: center;  /* Centraliza a imagem */
+    background-repeat: no-repeat; /* Evita que a imagem se repita */
+    min-height: 100vh;
+}
+.pagina-3{
+    background-image: url("/static/background/bg-sobre.jpg");
+    background-size: cover;       /* Faz a imagem cobrir o ecrã todo */
+    background-position: center;  /* Centraliza a imagem */
+    background-repeat: no-repeat; /* Evita que a imagem se repita */
+    min-height: 100vh;
+}
+/* MUDA SOMENTE O TITULO */
+h1{
+    font: 40px;
+    font-family: verdana;
+    color: blue;
+    text-align: center;
+}
+/* MUDA SOMENTE O TEXTO NO PARAGRAFO */
+p{
+    font-size: 30px;
+    color: red;
+}
+
+
+button{
+    display: block;
+    margin: 1px auto
+}
+
