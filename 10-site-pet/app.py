@@ -14,5 +14,17 @@ def atualizar_data():
 def index():
     return render_template('index.html')
 
+#carregar a pagina sobre
+@app.route('/sobre')
+def sobre():
+    return render_template('sobre.html')
+
+#carrega a pagina produto
+@app.route('/produtos')
+def produto():
+    return render_template('produtos.html')
+
+
+
 if __name__ == '__main__':
     app.run(debug=True)
