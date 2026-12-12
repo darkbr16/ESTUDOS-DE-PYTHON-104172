@@ -1,78 +1,254 @@
-* { /* Corrigido: era "-" e precisa ser "*" */
+
+/* =================================
+   CONFIGURAÇÕES GERAIS
+================================= */
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-h1 {
-    text-align: center;
-    font-size: 40px;
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-}
-
-nav {
-    text-align: center;
-    position: fixed;
-    width: 100%;
-    top: 0;
-}
-
 body {
+    font-family: system-ui, Arial, sans-serif;
+    min-height: 100vh;
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
 
+/* =================================
+   PLANOS DE FUNDO
+================================= */
+
 .body-index {
-    background-image: url('../static/img/background.jpeg');
-}
-
-img {
-    display: block; /* Necessário para o margin: auto centralizar a imagem */
-    max-width: 50%;
-    height: auto;
-    margin: 5px auto;
-}
-
-/* Imagens só da página de produtos */
-.body-produto img {
-    width: 200px; /* Estava 20px (muito pequeno) */
-    height: 200px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-/* Dá um espaço em cima e embaixo para o menu e o rodapé fixos não tamparem os produtos */
-.body-produto div {
-    padding-top: 50px;
-    padding-bottom: 80px;
-}
-
-p {
-    text-align: center;
-    font-size: 15px;
-    color: rgb(1, 1, 163);
-}
-
-/* Aumenta apenas o texto dos produtos e preços */
-.body-produto div p {
-    font-size: 22px;
-    font-weight: bold;
-    margin-bottom: 30px;
-}
-
-footer {
-    text-align: center;
-    position: fixed;
-    width: 100%;
-    bottom: 0;
+    background-image: url('img/background.jpeg');
 }
 
 .body-sobre {
-    background-image: url('../static/img/background-sobre.jpeg');
+    background-image: url('img/background-sobre.jpeg');
 }
 
 .body-produto {
-    background-image: url('../static/img/background-produtos.jpeg');
+    background-image: url('img/background-produtos.jpeg');
+}
+
+/* =================================
+   MENU DE NAVEGAÇÃO
+================================= */
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 100%;
+    padding: 18px;
+    background-color: #24364b;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffc857;
+}
+
+/* =================================
+   TÍTULOS
+================================= */
+
+h1 {
+    text-align: center;
+    font-size: 35px;
+    color: #24364b;
+    margin: 25px 0;
+}
+h2 {
+    text-align: center;
+    font-size: 28px;
+    color: #24364b;
+    margin: 25px 0;
+}
+
+/* =================================
+   HOME
+================================= */
+
+.body-index h1 {
+    text-align: center;
+    margin: 30px auto;
+}
+
+.body-index p {
+    text-align: center;
+    font-size: 18px;
+    margin: 15px auto;
+}
+
+.body-index img {
+    display: block;
+    max-width: 50%;
+    height: auto;
+    margin: 20px auto;
+}
+
+/* =================================
+   PÁGINA SOBRE
+================================= */
+
+.body-sobre h1 {
+    text-align: center;
+}
+
+.body-sobre p {
+    text-align: center;
+    font-size: 18px;
+    margin: 15px auto;
+}
+
+/* =================================
+   PRODUTOS
+================================= */
+
+.lista-produtos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    padding: 35px 20px;
+}
+
+.lista-produtos h1 {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.produto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 200px;
+    min-height: 240px;
+    padding: 15px;
+
+    background-color: white;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+    transition: transform 0.2s;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+}
+
+/* IMAGENS DOS PRODUTOS */
+
+.produto img {
+    width: 120px;
+    height: 120px;
+    max-width: 100%;
+    object-fit: contain;
+    margin: 0 auto 12px;
+    border-radius: 8px;
+}
+
+/* NOMES DOS PRODUTOS */
+
+.produto p {
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    color: #24364b;
+    margin-bottom: 10px;
+}
+
+/* PREÇOS */
+
+.produto span {
+    color: #168447;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* =================================
+   PARÁGRAFOS GERAIS
+================================= */
+
+p {
+    font-size: 15px;
+}
+
+/* =================================
+   RODAPÉ
+================================= */
+
+footer {
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    background-color: #24364b;
+    color: white;
+}
+
+footer p {
+    color: white;
+    margin: 5px;
+}
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 26px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .body-index img {
+        max-width: 90%;
+    }
+
+    .produto {
+        width: 155px;
+    }
+
+    .produto img {
+        width: 100px;
+        height: 100px;
+    }
+
+}
+
+.body-servicos {
+    background-image: url('img/Fundo\ Pet\ com\ Patinhas\ e\ Ondas\ Laranja.png');
+    
+}
+.servico img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
 }

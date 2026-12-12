@@ -1,76 +1,93 @@
+
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
+
 <head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Produtos</title>
+
+    <title>Produtos | Pet Shop</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
+
 <body class="body-produto">
+
     <header>
         <nav>
-            <!-- BARRA DE NAVEGAÇÃO -->
-            <a href="/">home</a>
-            <a href="/produtos">produtos</a>
-            <a href="/servicos">serviços</a>
-            <a href="/sobre">sobre</a>
+            <a href="/">Home</a>
+            <a href="/produtos">Produtos</a>
+            <a href="/servicos">Serviços</a>
+            <a href="/sobre">Sobre</a>
         </nav>
     </header>
 
-    <!-- CONTEÚDO DA PÁGINA -->
-    <div class="lista-produtos">
+    <main class="lista-produtos">
+
         <h1>Produtos da nossa loja</h1>
 
         <div class="produto">
-            <img class="img-produto" src="../static/img/raça de cachorro.jpeg" alt="ração de cachorro">
-            <p>Ração para cachorro 10kg - R$ 120,00</p>
+            <img src="{{ url_for('static', filename='img/raça de cachorro.jpeg') }}" alt="Ração de cachorro">
+            <p>Ração para cachorro 10kg</p>
+            <span>R$ 120,00</span>
         </div>
 
         <div class="produto">
-            <img class="img-produto" src="../static/img/areia de gato.jpeg" alt="areia de gato">
-            <p>Areia higiênica para gato - R$ 35,00</p>
+            <img src="{{ url_for('static', filename='img/areia de gato.jpeg') }}" alt="Areia de gato">
+            <p>Areia higiênica para gato</p>
+            <span>R$ 35,00</span>
         </div>
 
         <div class="produto">
-            <img class="img-produto" src="../static/img/arranhador.jpeg" alt="arranhador">
-            <p>Arranhador de sisal - R$ 90,00</p>
+            <img src="{{ url_for('static', filename='img/arranhador.jpeg') }}" alt="Arranhador">
+            <p>Arranhador de sisal</p>
+            <span>R$ 90,00</span>
         </div>
 
         <div class="produto">
-            <img class="img-produto" src="../static/img/coleira.jpeg" alt="coleira guia">
-            <p>Coleira com guia - R$ 45,00</p>
+            <img src="{{ url_for('static', filename='img/coleira.jpeg') }}" alt="Coleira com guia">
+            <p>Coleira com guia</p>
+            <span>R$ 45,00</span>
         </div>
 
         <div class="produto">
-            <img class="img-produto" src="../static/img/cama.jpeg" alt="cama para pet">
-            <p>Caminha média - R$ 80,00</p>
+            <img src="{{ url_for('static', filename='img/cama.jpeg') }}" alt="Cama para pet">
+            <p>Caminha média</p>
+            <span>R$ 80,00</span>
         </div>
 
         <div class="produto">
-            <img class="img-produto" src="../static/img/bolinha.jpeg" alt="bolinha para pet">
-            <p>Bolinha de borracha - R$ 15,00</p>
+            <img src="{{ url_for('static', filename='img/bolinha.jpeg') }}" alt="Bolinha para pet">
+            <p>Bolinha de borracha</p>
+            <span>R$ 15,00</span>
         </div>
 
         <div class="produto">
-            <img class="img-produto" src="../static/img/shampoo.jpeg" alt="shampoo para pet">
-            <p>Shampoo neutro pet - R$ 28,00</p>
+            <img src="{{ url_for('static', filename='img/shampoo.jpeg') }}" alt="Shampoo para pet">
+            <p>Shampoo neutro pet</p>
+            <span>R$ 28,00</span>
         </div>
 
         <div class="produto">
-            <img class="img-produto" src="../static/img/pote.jpeg" alt="Comedouro duplo">
-            <p>Comedouro duplo - R$ 30,00</p>
+            <img src="{{ url_for('static', filename='img/pote.jpeg') }}" alt="Comedouro duplo">
+            <p>Comedouro duplo</p>
+            <span>R$ 30,00</span>
         </div>
 
         <div class="produto">
-            <img class="img-produto" src="../static/img/raçao gato.jpeg" alt="ração para gato">
-            <p>Ração para gato 10kg - R$ 110,00</p>
+            <img src="{{ url_for('static', filename='img/raçao gato.jpeg') }}" alt="Ração para gato">
+            <p>Ração para gato 10kg</p>
+            <span>R$ 110,00</span>
         </div>
-    </div>
 
-    <!-- RODAPÉ DA PÁGINA -->
+    </main>
+
     <footer>
         <p>Somos uma empresa que busca cuidar do seu pet.</p>
         <p>Conheça nossos produtos e serviços.</p>
-        <p>&copy;{{ anoAtual }} - Todos os direitos reservados</p>
+        <p>&copy; {{ anoAtual }} - Todos os direitos reservados</p>
     </footer>
+
 </body>
 </html>

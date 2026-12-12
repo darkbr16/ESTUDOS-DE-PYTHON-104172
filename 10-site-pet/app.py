@@ -24,6 +24,10 @@ def sobre():
 def produto():
     return render_template('produtos.html')
 
+#carrega a pagina servicos
+@app.route('/servicos')
+def servicos():
+    return render_template('servicos.html')
 
 
 if __name__ == '__main__':
